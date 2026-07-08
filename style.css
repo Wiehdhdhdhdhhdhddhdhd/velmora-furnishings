@@ -1,0 +1,96 @@
+/* Velmora Furnishings */
+
+body{
+    font-family: Arial, sans-serif;
+    background:#f8f9fa;
+    color:#333;
+}
+
+/* Navbar */
+
+.navbar{
+    padding:15px 0;
+}
+
+.navbar-brand{
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Hero */
+
+h1{
+    font-weight:bold;
+}
+
+.btn-dark{
+    border-radius:30px;
+    padding:10px 25px;
+}
+
+/* Cards */
+
+.card{
+    border:none;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.2);
+}
+
+.card img{
+    height:260px;
+    object-fit:cover;
+}
+
+/* Categories */
+
+section h2{
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+/* Footer */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:40px 20px;
+}
+
+/* WhatsApp Button */
+
+.whatsapp-btn{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    background:#25D366;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:28px;
+    text-decoration:none;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+h1{
+    font-size:35px;
+}
+
+.navbar-brand{
+    font-size:22px;
+}
+
+}

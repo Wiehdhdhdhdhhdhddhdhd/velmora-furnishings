@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Product | Velmora Furnishings</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<script src="js/script.js"></script>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="index.html">
+Velmora Furnishings
+</a>
+
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+
+<ul class="navbar-nav ms-auto">
+
+<li class="nav-item">
+<a class="nav-link" href="index.html">Home</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="shop.html">Shop</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="about.html">About</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="contact.html">Contact</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link" href="cart.html">
+Cart 🛒 <span id="cartCount" class="badge bg-danger">0</span>
+</a>
+</li>
+
+</ul>
+
+</div>
+
+</div>
+</nav>
+
+<section class="container py-5">
+
+<div class="row">
+
+<div class="col-lg-6">
+<img
+id="productImage"
+src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900"
+class="img-fluid rounded shadow">
+</div>
+
+<div class="col-lg-6">
+
+<h1 id="productName">Milan Wardrobe</h1>
+
+<h3 class="text-success" id="productPrice">£219</h3>
+
+<p id="productDescription">
+Premium sliding wardrobe with modern finish.
+Available across the UK with fast delivery.
+</p>
+
+<ul id="productSpecs">
+<li>Premium Quality</li>
+<li>Sliding Doors</li>
+<li>Large Storage Space</li>
+<li>UK Delivery</li>
+</ul>
+
+<button
+class="btn btn-success btn-lg"
+onclick="buyOnWhatsApp('Milan Wardrobe - £219')">
+
+Order on WhatsApp
+
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer class="bg-dark text-white text-center p-4">
+© 2026 Velmora Furnishings
+</footer>
+<script>
+
+const params = new URLSearchParams(window.location.search);
+const product = params.get("product");
+
+const products = {
+
+milan:{
+name:"Milan Wardrobe",
+price:"£219",
+image:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=900"
+},
+milan:{
+name:"Milan Wardrobe",
+price:"£219",
+image:"https://......",
+description:"Premium sliding wardrobe with mirrored doors and spacious storage."
+},
+specs:[
+"Premium Quality",
+"Sliding Doors",
+"Large Storage Space",
+"UK Delivery"
+],
+berlin:{
+name:"Berlin Sofabed",
+price:"£299",
+image:"https://images.unsplash.com/photo-1484154218962-a197022b5858?w=900"
+},
+berlin:{
+name:"Berlin Sofabed",
+price:"£299",
+image:"https://......",
+description:"Luxury fabric sofabed with modern design and comfortable seating."
+},
+specs:[
+"Luxury Fabric",
+"Converts Into Bed",
+"Soft Cushions",
+"UK Delivery"
+],
+oslo:{
+name:"Oslo Wardrobe",
+price:"£249",
+image:"https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=900"
+}
+oslo:{
+name:"Oslo Wardrobe",
+price:"£249",
+image:"https://......",
+description:"Modern wardrobe with elegant finish and large storage."
+}
+specs:[
+"Modern Design",
+"Mirror Finish",
+"Large Storage",
+"UK Delivery"
+],
+};
+
+if(products[product]){
+
+document.getElementById("productName").innerHTML = products[product].name;
+
+document.getElementById("productPrice").innerHTML = products[product].price;
+
+document.getElementById("productImage").src = products[product].image;
+
+document.getElementById("productDescription").innerHTML = products[product].description;
+
+}
+
+</script>
+</body>
+</html>
